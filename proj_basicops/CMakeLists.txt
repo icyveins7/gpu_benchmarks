@@ -142,6 +142,9 @@ target_sources(
 )
 
 # --------------------
+add_executable(pageable_vs_staged_h2d pageable_vs_staged_h2d.cu)
+
+# --------------------
 set_source_files_properties(profile_sections_example.cu PROPERTIES LANGUAGE CUDA)
 foreach(_target IN ITEMS
     profile_sections_example
