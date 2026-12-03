@@ -178,6 +178,9 @@ target_sources(
   ${PROJECT_SOURCE_DIR}/../src/containers/streams.cu
 )
 
+# --------------------
+add_executable(default_stream_probe default_stream_probe.cu)
+
 # # -------------------- Tests
 # if (GTEST_FOUND)
 #   message("Enabling tests for proj_basicops")
